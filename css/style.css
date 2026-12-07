@@ -529,6 +529,11 @@ textarea { resize: vertical; }
   .hero__grid, .split, .about, .contact { grid-template-columns: 1fr; }
   .page-hero__grid { grid-template-columns: 1fr; gap: 28px; }
   .page-hero__img { max-width: 640px; }
+  /* pages with a description: title, then image, then description */
+  .page-hero__grid:has(.page-hero__lead) { gap: 0; }
+  .page-hero__grid:has(.page-hero__lead) .page-hero__text { display: contents; }
+  .page-hero__grid:has(.page-hero__lead) .page-hero__img { order: 1; margin-top: 24px; }
+  .page-hero__grid:has(.page-hero__lead) .page-hero__lead { order: 2; margin-top: 28px; }
   .range__item { grid-template-columns: 1fr; gap: 28px; }
   .range__item:nth-child(even) .range__media { order: 0; }
   .range__media { max-width: 640px; }
