@@ -204,7 +204,7 @@ document.addEventListener("DOMContentLoaded", () => {
       showStatus("success", "Thank you! Your request has been sent. We will get back to you as soon as possible.");
     } catch (err) {
       console.error(err);
-      showStatus("fail", "Sorry, something went wrong. Please try again later or email us at md@tutejatradelink.net.");
+      showStatus("fail", "Sorry, something went wrong. Please try again later or email us at info@cellfiberllc.com.");
     } finally {
       submitBtn.disabled = false;
       submitBtn.textContent = "Send request";
